@@ -75,6 +75,10 @@ export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
 ```
 
 ```
+docker run -it ubuntu:16.04 /bin/bash
+```
+
+```
 apt-get update
 apt-get install git
 git clone https://github.com/salekd/rpizero_smart_camera.git
