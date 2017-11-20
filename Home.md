@@ -45,3 +45,9 @@ https://forums.docker.com/t/docker-17-03-on-raspberry-pi-zero-w/33027/2
 
 (echo -n '{"image": "'; base64 ~/Pictures/1.jpg; echo '"}') |
 curl -H "Content-Type: application/json" -d @-  http://some/url/ 
+
+
+
+https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md
+
+export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
