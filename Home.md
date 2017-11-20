@@ -36,3 +36,5 @@ https://stackoverflow.com/questions/26070547/decoding-base64-from-post-to-use-in
 docker build -t tf-test .
 
 https://blog.alexellis.io/quickstart-openfaas-cli/
+
+https://github.com/faas-and-furious/inception-function
