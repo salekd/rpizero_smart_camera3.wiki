@@ -8,6 +8,7 @@ git clone https://github.com/openfaas/faas
 
 ```
 curl -sSL https://get.docker.com | sh
+sudo usermod -aG docker pi
 ```
 
 ```
