@@ -8,6 +8,7 @@ git clone https://github.com/openfaas/faas
 docker swarm init
 
 cd faas
+
 ./deploy_stack.sh
 
 curl -sSL https://cli.openfaas.com | sudo sh
@@ -21,7 +22,13 @@ faas-cli build -f ./hello-python.yml
 docker images | grep hello-python
 
 faas-cli deploy -f ./hello-python.yml
+
 faas-cli list
 
 curl localhost:8080/function/hello-python -d "it's David here"
+
 echo "it's David here" | faas-cli invoke hello-python
+
+
+
+https://stackoverflow.com/questions/26070547/decoding-base64-from-post-to-use-in-pil
