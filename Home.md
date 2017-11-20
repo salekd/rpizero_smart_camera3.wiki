@@ -106,6 +106,8 @@ python object_detection_test.py
 ```
 
 ```
+import json
+from json import encoder
 import os
 import sys
 
@@ -191,9 +193,20 @@ if __name__ == '__main__':
 
     # Detect objects
     scores, classes, image_with_labels = detect_objects(image_np, sess, detection_graph)
-    print("\n".join("{0:<20s}: {1:.1f}%".format(category_index[c]['name'], s*100.) for (c, s) in zip(classes[0], scores[0])))
+    #print("\n".join("{0:<20s}: {1:.1f}%".format(category_index[c]['name'], s*100.) for (c, s) in zip(classes[0], scores[0])))
     #plt.imshow(image_with_labels)
     #plt.show()
+    encoder.FLOAT_REPR = lambda f: format(f, '.4f')
+    encoder.c_make_encoder = None
+    result = [{'class': category_index[c]['name'], 'score': float(s)} for (c, s) in zip(classes[0], scores[0])]
+    print json.dumps(result)
 
     sess.close()
+```
+
+https://stedolan.github.io/jq/
+
+```
+apt-get install jq
+python object_detection_test.py |  jq '.[] | select(.score > 0.5)'
 ```
