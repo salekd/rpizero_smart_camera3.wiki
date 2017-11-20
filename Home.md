@@ -51,3 +51,5 @@ curl -H "Content-Type: application/json" -d @-  http://some/url/
 https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md
 
 export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
+
+apt-get install python-tk
