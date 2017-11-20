@@ -40,3 +40,8 @@ https://blog.alexellis.io/quickstart-openfaas-cli/
 https://github.com/faas-and-furious/inception-function
 
 https://forums.docker.com/t/docker-17-03-on-raspberry-pi-zero-w/33027/2
+
+(echo -n '{"image": "'; base64 ~/Desktop/cam.jpg; echo '"}')
+
+(echo -n '{"image": "'; base64 ~/Pictures/1.jpg; echo '"}') |
+curl -H "Content-Type: application/json" -d @-  http://some/url/ 
