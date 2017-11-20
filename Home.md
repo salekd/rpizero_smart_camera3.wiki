@@ -7,6 +7,9 @@ git clone https://github.com/openfaas/faas
 
 docker swarm init
 
+cd faas
+./deploy_stack.sh
+
 curl -sSL https://cli.openfaas.com | sudo sh
 
 mkdir -p ~/functions && cd ~/functions
@@ -16,3 +19,5 @@ faas-cli new --lang python hello-python
 faas-cli build -f ./hello-python.yml
 
 docker images | grep hello-python
+
+faas-cli deploy -f ./hello-python.yml
