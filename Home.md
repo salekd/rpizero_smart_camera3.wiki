@@ -84,7 +84,10 @@ export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
 
 ```
 docker run -it ubuntu:16.04 /bin/bash
+docker run -it resin/rpi-raspbian /bin/bash
 ```
+
+https://hub.docker.com/r/resin/rpi-raspbian/
 
 ```
 apt-get update
