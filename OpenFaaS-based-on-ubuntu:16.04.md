@@ -1,6 +1,6 @@
 This wiki explains how to deploy a serverless function for TensorFlow Object Detection API with the SSD MobileNet v1 model, using OpenFaaS and starting from the ubuntu:16.04 Docker image.
 
-Links:
+The instructions below were inspired by the information found in these links:
 * https://github.com/faas-and-furious/inception-function
 * https://blog.alexellis.io/quickstart-openfaas-cli/
 
@@ -43,7 +43,7 @@ https://stedolan.github.io/jq/
 Install jq with `apt-get install jq` or `brew install jq` and try the following:
 
 ```
-python object_detection_test.py |  jq '.[] | select(.score > 0.5)'
+curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" |  jq '.[] | select(.score > 0.5)'
 ```
 
 
