@@ -29,7 +29,7 @@ Invoke the function.
 curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')"
 ```
 
-Using *jq*, sed for JSON data, you can select only the classes with high probability.
+Using **jq**, sed for JSON data, you can select only the classes with high probability.
 
 https://stedolan.github.io/jq/
 
