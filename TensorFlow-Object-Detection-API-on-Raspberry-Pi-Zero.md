@@ -26,7 +26,7 @@ cd models/research/
 protoc object_detection/protos/*.proto --python_out=.
 ```
 
-Add libraries to PYTHONPATH in .bashrc as explained in https://github.com/tensorflow/models/blob/master/object_detection/g3doc/installation.md#add-libraries-to-pythonpath
+Add libraries to PYTHONPATH in .bashrc as explained in https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/installation.md#add-libraries-to-pythonpath
 
 ```
 export PYTHONPATH=$PYTHONPATH:/home/pi/models/research:/home/pi/models/research/slim
@@ -36,7 +36,7 @@ export PYTHONPATH=$PYTHONPATH:/home/pi/models/research:/home/pi/models/research/
 ***
 ### Download pre-trained model
 
-This page lists the available pre-trained models for the object detection: https://github.com/tensorflow/models/blob/master/object_detection/g3doc/detection_model_zoo.md
+This page lists the available pre-trained models for the object detection: https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md
 
 The models are trained on the COCO dataset http://mscoco.org/
 
