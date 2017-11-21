@@ -1,4 +1,8 @@
-This wiki describes how to create your first serverless python function with OpenFaaS. The instructions are directly copied from the blog by Alex Ellis below, with minor comments added.
+This wiki describes how to create your first serverless python function with **OpenFaaS** - a serverless framework for Docker and Kubernetes.
+
+https://www.openfaas.com/
+
+The instructions are directly copied from the blog by Alex Ellis below, with minor comments added.
 
 https://blog.alexellis.io/first-faas-python-function/
 
