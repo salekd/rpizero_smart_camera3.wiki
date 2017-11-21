@@ -67,7 +67,7 @@ Test asynchronous processing with one function calling the other:
 ```
 curl localhost:8080/async-function/faas-mobilenet \
 -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
--H "X-Callback-Url: localhost:8080/function/faas-s3-email"
+-H "X-Callback-Url: http://localhost:8080/function/faas-s3-email"
 ```
 
 The final solution can be deployed by changing the that gets executed when a new image is saved by the Motion software. Specify `/home/pi/rpizero_smart_camera2/process_last_photo.py` in `.motion/motion.conf`.
