@@ -70,4 +70,4 @@ curl localhost:8080/async-function/faas-mobilenet \
 -H "X-Callback-Url: http://localhost:8080/function/faas-s3-email"
 ```
 
-The final solution can be deployed by changing the that gets executed when a new image is saved by the Motion software. Specify `/home/pi/rpizero_smart_camera2/process_last_photo.py` in `.motion/motion.conf`.
+The final solution can be deployed by changing the that gets executed when a new image is saved by the Motion software. Specify `/home/pi/rpizero_smart_camera3/process_last_photo.sh` in `.motion/motion.conf`.
