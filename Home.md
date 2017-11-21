@@ -56,8 +56,8 @@ echo "it's David here" | faas-cli invoke hello-python
 https://stackoverflow.com/questions/26070547/decoding-base64-from-post-to-use-in-pil
 
 ```
-docker build -t tf-test .
-docker build -t tf-test -f Dockerfile.rpizero .
+docker build -t faas-mobilenet .
+docker build -t faas-mobilenet-rpizero -f Dockerfile.rpizero .
 ```
 
 https://blog.alexellis.io/quickstart-openfaas-cli/
