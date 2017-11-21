@@ -1,4 +1,4 @@
-This wiki explains how to deploy a serverless function for TensorFlow Object Detection API with the SSD MobileNet v1 model, using OpenFaaS and starting from the ubuntu:16.04 Docker image.
+This wiki explains how to deploy a serverless function for **TensorFlow Object Detection API** with the **SSD MobileNet v1** model, using **OpenFaaS** and starting from the **ubuntu:16.04** Docker image.
 
 The instructions below were inspired by the information found in these links:
 * https://github.com/faas-and-furious/inception-function
