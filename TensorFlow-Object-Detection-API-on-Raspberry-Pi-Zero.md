@@ -21,15 +21,15 @@ git clone https://github.com/tensorflow/models.git
 The Tensorflow Object Detection API uses Protobufs to configure model and training parameters. Before the framework can be used, the Protobuf libraries must be compiled.
 
 ```
-sudo apt-get install protobuf-compiler
-cd models
+sudo apt-get install -y protobuf-compiler
+cd models/research/
 protoc object_detection/protos/*.proto --python_out=.
 ```
 
 Add libraries to PYTHONPATH in .bashrc as explained in https://github.com/tensorflow/models/blob/master/object_detection/g3doc/installation.md#add-libraries-to-pythonpath
 
 ```
-export PYTHONPATH=$PYTHONPATH:/home/pi/models:/home/pi/models/slim
+export PYTHONPATH=$PYTHONPATH:/home/pi/models/research:/home/pi/models/research/slim
 ```
 
 
