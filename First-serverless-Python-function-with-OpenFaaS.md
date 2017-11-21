@@ -110,3 +110,9 @@ Invoke function in one of the following ways:
 curl localhost:8080/function/hello-python -d "it's David here"
 echo "it's David here" | faas-cli invoke hello-python
 ```
+
+You can also invoke the function from a different machine on your local network:
+
+```
+curl 192.168.2.2:8080/function/hello-python -d "it's David here"
+```
