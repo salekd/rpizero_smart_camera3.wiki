@@ -26,6 +26,8 @@ docker tag faas-mobilenet $DOCKER_ID_USER/faas-mobilenet
 docker push $DOCKER_ID_USER/faas-mobilenet
 ```
 
+The image can be downloaded from here https://hub.docker.com/r/salekd/faas-mobilenet/
+
 Deploy the function using the image.
 
 ```
