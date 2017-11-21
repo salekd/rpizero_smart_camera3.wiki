@@ -14,6 +14,7 @@ Follow the installation instructions in https://github.com/salekd/rpizero_smart_
 Build a Docker image for the serverless function.
 
 ```
+cd faas-mobilenet
 docker build -t faas-mobilenet .
 ```
 
