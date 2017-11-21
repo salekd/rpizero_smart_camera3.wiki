@@ -1,14 +1,42 @@
+Links:
+* https://github.com/faas-and-furious/inception-function
+* https://blog.alexellis.io/quickstart-openfaas-cli/
+
+Build a Docker image for the serverless function.
 
 ```
 docker build -t faas-mobilenet .
 ```
 
-```
-faas-cli deploy --image tf-test --name tf-test --fprocess "python function/handler.py"
-```
+Push the new image to Docker Cloud.
 
 ```
-curl localhost:8080/function/tf-test -d "$(echo -n '{"image": "'; base64 20171119165732-01.jpg | tr -d '\n'; echo '"}')"
+export DOCKER_ID_USER="salekd"
+docker login
+docker tag faas-mobilenet $DOCKER_ID_USER/faas-mobilenet
+docker push $DOCKER_ID_USER/faas-mobilenet
+```
+
+Deploy the function using the image.
+
+```
+faas-cli deploy --image faas-mobilenet --name faas-mobilenet --fprocess "python function/handler.py"
+```
+
+Invoke the function.
+
+```
+curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')"
+```
+
+Using *jq*, sed for JSON data, you can select only the classes with high probability.
+
+https://stedolan.github.io/jq/
+
+Install jq with `apt-get install jq` or `brew install jq` and try the following:
+
+```
+python object_detection_test.py |  jq '.[] | select(.score > 0.5)'
 ```
 
 
