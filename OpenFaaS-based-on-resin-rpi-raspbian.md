@@ -1,4 +1,22 @@
-resin/rpi-raspbian
+This wiki explains how to deploy a serverless function for **TensorFlow Object Detection API** with the **SSD MobileNet v1** model, using **OpenFaaS** and starting from the **resin/rpi-raspbian** Docker image.
+This image is part of the base image series for IoT devices by https://resin.io/?ref=dockerhub
+
+https://hub.docker.com/r/resin/rpi-raspbian/
+
+
+
+***
+### Serverless function for TensorFlow Object Detection API
+
+Follow the installation instructions in https://github.com/salekd/rpizero_smart_camera3/wiki/First-serverless-Python-function-with-OpenFaaS
+
+Build a Docker image for the serverless function.
+
+```
+docker build -t faas-mobilenet-rpizero -f Dockerfile.rpizero .
+```
+
+Unfortunately, this fails with the error below.
 
 ```
 Get:112 http://archive.raspbian.org/raspbian/ jessie/main python-tk armhf 2.7.8-2 [23.3 kB]
