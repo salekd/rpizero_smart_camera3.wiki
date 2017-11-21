@@ -29,7 +29,7 @@ docker push $DOCKER_ID_USER/faas-mobilenet
 Deploy the function using the image.
 
 ```
-faas-cli deploy --image faas-mobilenet --name faas-mobilenet --fprocess "python function/handler.py"
+faas-cli deploy --image faas-mobilenet --name faas-mobilenet
 ```
 
 Invoke the function.
