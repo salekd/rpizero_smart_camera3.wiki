@@ -49,6 +49,7 @@ curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 
 
 
 
+***
 ### Run TensorFlow Object Detection API from ubuntu:16.04
 
 This section serves as a reference for installing and running TensorFlow Object Detection API in the ubuntu:16.04 Docker image.
