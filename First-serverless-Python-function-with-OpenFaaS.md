@@ -1,4 +1,4 @@
-This wiki describes how to create your first serverless python function with **OpenFaaS** - a serverless framework for Docker and Kubernetes.
+This wiki describes how to create your first serverless python function with **OpenFaaS**. OpenFaas is a serverless framework for Docker and Kubernetes.
 
 https://www.openfaas.com/
 
