@@ -46,9 +46,9 @@ faas-cli deploy --image faas-mobilenet --name faas-mobilenet --fprocess "python 
 cd faas-s3-email
 docker build -t faas-s3-email .
 faas-cli deploy --image faas-s3-email --name faas-s3-email
+cd ..
 ```
 
 ```
-cd ..
 curl localhost:8080/function/faas-s3-email -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '", "detected_objects": [{"class": "person", "score": 0.9}]}')"
 ```
