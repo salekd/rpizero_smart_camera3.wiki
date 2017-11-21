@@ -23,3 +23,10 @@ You can use the following site to setup a public endpoint for testing HTTP callb
 curl localhost:8080/async-function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
 -H "X-Callback-Url: https://requestb.in/14sqaoh1"
 ```
+
+```
+cd faas-s3-email
+docker build -t faas-s3-email .
+faas-cli deploy --image faas-s3-email --name faas-s3-email
+curl localhost:8080/function/faas-s3-email -d "$(echo -n '{"image": "'; base64 ../50-20171111115421-01.jpg | tr -d '\n'; echo '", "detected_objects": [{"class": "person", "score": 0.9}]}')"
+```
