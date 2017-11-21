@@ -9,6 +9,8 @@ The instructions below were inspired by the information found in these links:
 ***
 ### Serverless function for TensorFlow Object Detection API
 
+Follow the installation instructions in https://github.com/salekd/rpizero_smart_camera3/wiki/First-serverless-Python-function-with-OpenFaaS
+
 Build a Docker image for the serverless function.
 
 ```
