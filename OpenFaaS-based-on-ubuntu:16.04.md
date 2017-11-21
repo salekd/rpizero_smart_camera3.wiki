@@ -1,4 +1,21 @@
+
+```
+docker build -t faas-mobilenet .
+```
+
+```
+faas-cli deploy --image tf-test --name tf-test --fprocess "python function/handler.py"
+```
+
+```
+curl localhost:8080/function/tf-test -d "$(echo -n '{"image": "'; base64 20171119165732-01.jpg | tr -d '\n'; echo '"}')"
+```
+
+
+
 ### Run TensorFlow ObjectDetection API from ubuntu:16.04
+
+This section serves as a reference for installing and running TensorFlow ObjectDetection API in the ubuntu:16.04 Docker image.
 
 Start from the ubuntu:16.04 docker image
 
