@@ -46,7 +46,7 @@ Install jq with `apt-get install jq` or `brew install jq` and try the following:
 
 ```
 curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
-|  jq '.[] | select(.score > 0.5)'
+| jq -R 'fromjson?' | jq '.[] | select(.score > 0.5)'
 ```
 
 
