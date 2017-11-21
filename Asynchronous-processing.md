@@ -7,8 +7,6 @@ The advantages of asynchronous processing are:
 * Process work whenever resources are available rather than immediately.
 * Consume a large batch of work within a few seconds and let it process at its own pace.
 
-The implementation for asynchronous processing uses NATS Streaming.
-
 **The idea of using asynchronous processing for smart security camera is the following. The first serverless function could detect objects in an image and pass the results of the classification together with the image data onto another serverless function. This function could upload the image to Amazon S3 and send an e-mail notification in case a person was detected. These functions are not yet implemented.**
 
 To enable asynchronous processing, run the following script:
