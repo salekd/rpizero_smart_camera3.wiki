@@ -19,10 +19,10 @@ sudo weavedinstaller
 
 ```
 ===========  Installed remot3.it Services  =================
-Protocol    Port    Service        remot3.it Service Name
+Protocol	Port	Service		remot3.it Service Name
 ------------------------------------------------------------
-HTTP        8081    motion          motion
-SSH        22    sshd            SSH-Pi
+HTTP		8081	motion      	motion
+SSH		22	sshd        	SSH-Pi
 ------------------------------------------------------------
  Device Name: rpizero_smart_camera
 ============================================================
