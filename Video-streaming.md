@@ -28,7 +28,7 @@ You can choose from the following attachments:
      5) Return to previous menu
 ```
 
-It may be handy to enable SSH connection for troubleshooting. For the video streaming, enable HTTP server on port 8081, which is the one used for video streaming by the Motion software. At the end of the configuration you should see something like this:
+It may be handy to enable SSH connection for troubleshooting. For video streaming enable HTTP server on port 8081, which is the one used for video streaming by the Motion software. At the end of the configuration you should see something like this:
 
 ```
 ===========  Installed remot3.it Services  =================
