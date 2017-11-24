@@ -21,7 +21,9 @@ The instructions below show how to achieve this and tie together into a final so
 To enable asynchronous processing, run the following script:
 
 ```
+docker swarm init
 cd faas
+./deploy_stack.sh
 ./deploy_extended.sh
 ```
 
