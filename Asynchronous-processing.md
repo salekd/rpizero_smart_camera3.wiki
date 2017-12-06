@@ -33,7 +33,7 @@ You can use the following site to setup a public endpoint for testing HTTP callb
 ```
 faas-cli deploy --image faas-mobilenet --name faas-mobilenet
 
-curl localhost:8080/async-function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
+curl localhost:8080/async-function/faas-mobilenet -d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
 -H "X-Callback-Url: https://requestb.in/14sqaoh1"
 ```
 
@@ -61,14 +61,14 @@ Test the latter function:
 
 ```
 curl localhost:8080/function/faas-s3-email \
--d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '", "detected_objects": [{"class": "person", "score": 0.9}]}')"
+-d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '", "detected_objects": [{"class": "person", "score": 0.9}]}')"
 ```
 
 Test asynchronous processing with one function calling the other:
 
 ```
 curl 192.168.2.2:8080/async-function/faas-mobilenet \
--d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
+-d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
 -H "X-Callback-Url: http://192.168.2.2:8080/function/faas-s3-email"
 ```
 
