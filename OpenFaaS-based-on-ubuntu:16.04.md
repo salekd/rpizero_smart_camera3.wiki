@@ -38,7 +38,7 @@ faas-cli deploy --image faas-mobilenet --name faas-mobilenet
 Invoke the function.
 
 ```
-curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')"
+curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')"
 ```
 
 Using **jq**, sed for JSON data, you can select only the classes with high probability.
@@ -48,7 +48,7 @@ https://stedolan.github.io/jq/
 Install jq with `apt-get install jq` or `brew install jq` and try the following:
 
 ```
-curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"image": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
+curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
 | jq -R 'fromjson?' | jq '.detected_objects[] | select(.score > 0.5)'
 ```
 
