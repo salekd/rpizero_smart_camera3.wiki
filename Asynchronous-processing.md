@@ -67,9 +67,9 @@ curl localhost:8080/function/faas-s3-email \
 Test asynchronous processing with one function calling the other:
 
 ```
-curl 192.168.2.2:8080/async-function/faas-mobilenet \
+curl 192.168.2.5:8080/async-function/faas-mobilenet \
 -d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')" \
--H "X-Callback-Url: http://192.168.2.2:8080/function/faas-s3-email"
+-H "X-Callback-Url: http://192.168.2.5:8080/function/faas-s3-email"
 ```
 
 The final solution can be deployed by changing the script that gets executed when a new image is saved by the Motion software. Specify `/home/pi/rpizero_smart_camera3/process_last_photo.sh` in `.motion/motion.conf`.
