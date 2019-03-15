@@ -11,6 +11,6 @@ https://github.com/salekd/rpizero_smart_camera3/wiki/Video-streaming
 
 I also tried deploying the serverless function directly on Raspberry Pi Zero. The following wiki pages are related to this effort:
 * Successful installation of TensorFlow Object Detection API on Raspberry Pi Zero: https://github.com/salekd/rpizero_smart_camera3/wiki/TensorFlow-Object-Detection-API-on-Raspberry-Pi-Zero
-* Unsuccessful deplyment of a serverless function for **TensorFlow Object Detection API** with the **SSD MobileNet v1** model, using **OpenFaaS** and starting from the **resin/rpi-raspbian** Docker image: https://github.com/salekd/rpizero_smart_camera3/wiki/OpenFaaS-based-on-resin-rpi-raspbian
+* Unsuccessful deplyment of a serverless function for **TensorFlow Object Detection API** with the **SSD MobileNet v1** model, using **OpenFaaS** and starting from the **schachr/raspbian-stretch** Docker image: https://github.com/salekd/rpizero_smart_camera3/wiki/OpenFaaS-based-on-raspbian
 
 ![](https://github.com/salekd/rpizero_smart_camera/blob/master/camera.JPG)
