@@ -23,4 +23,4 @@ docker build -t faas-mobilenet-rpi faas-mobilenet
 This Dockerfile compiles protobuf and installs TensorFlow. I followed the example from
 https://github.com/EdjeElectronics/TensorFlow-Object-Detection-on-the-Raspberry-Pi
 
-The image is available here: https://hub.docker.com/r/salekd/faas-mobilenet/
+**The image for Raspberry Pi 3 B+ is available here:** https://hub.docker.com/r/salekd/faas-mobilenet-rpi/
