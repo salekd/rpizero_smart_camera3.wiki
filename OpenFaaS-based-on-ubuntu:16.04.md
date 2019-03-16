@@ -18,6 +18,8 @@ cd faas-mobilenet
 docker build -t faas-mobilenet .
 
 docker run -p 8080:8080 faas-mobilenet
+
+curl localhost:8080 -d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')"
 ```
 
 Push the new image to Docker Cloud.
@@ -25,8 +27,8 @@ Push the new image to Docker Cloud.
 ```
 export DOCKER_ID_USER="salekd"
 docker login
-docker tag faas-mobilenet $DOCKER_ID_USER/faas-mobilenet:1.0.1
-docker push $DOCKER_ID_USER/faas-mobilenet:1.0.1
+docker tag faas-mobilenet $DOCKER_ID_USER/faas-mobilenet:1.1.1
+docker push $DOCKER_ID_USER/faas-mobilenet:1.1.1
 ```
 
 **The image can be downloaded from** https://hub.docker.com/r/salekd/faas-mobilenet/
