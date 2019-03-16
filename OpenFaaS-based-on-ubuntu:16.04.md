@@ -16,6 +16,8 @@ Build a Docker image for the serverless function.
 ```
 cd faas-mobilenet
 docker build -t faas-mobilenet .
+
+docker run -p 8080:8080 faas-mobilenet
 ```
 
 Push the new image to Docker Cloud.
@@ -23,8 +25,8 @@ Push the new image to Docker Cloud.
 ```
 export DOCKER_ID_USER="salekd"
 docker login
-docker tag faas-mobilenet $DOCKER_ID_USER/faas-mobilenet
-docker push $DOCKER_ID_USER/faas-mobilenet
+docker tag faas-mobilenet $DOCKER_ID_USER/faas-mobilenet:1.0.1
+docker push $DOCKER_ID_USER/faas-mobilenet:1.0.1
 ```
 
 **The image can be downloaded from** https://hub.docker.com/r/salekd/faas-mobilenet/
