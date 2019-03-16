@@ -59,6 +59,21 @@ curl localhost:8080/function/faas-mobilenet -d "$(echo -n '{"filename": "50-2017
 
 
 ***
+### Serverless function for TensorFlow Object Detection API with Flask
+
+The `python3-flask` template available via `faas-cli template store pull` can preload the model, leading to much quicker inference.
+
+```
+docker build -t faas-mobilenet-flask faas-mobilenet-flask
+
+docker run -p 8080:8080 faas-mobilenet-flask
+
+curl -X POST -H "Content-Type: application/json" localhost:8080 -d "$(echo -n '{"filename": "50-20171111115421-01.jpg", "image_data": "'; base64 50-20171111115421-01.jpg | tr -d '\n'; echo '"}')"
+```
+
+
+
+***
 ### Run TensorFlow Object Detection API from ubuntu:16.04
 
 This section serves as a reference for installing and running TensorFlow Object Detection API in the ubuntu:16.04 Docker image.
