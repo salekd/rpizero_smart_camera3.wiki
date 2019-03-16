@@ -17,7 +17,12 @@ Build a Docker image for the serverless function.
 cp faas-mobilenet/Dockerfile.rpi faas-mobilenet/Dockerfile
 cp faas-mobilenet/function/requirements.txt.rpi faas-mobilenet/function/requirements.txt
 
-docker build -t faas-mobilenet-rpi faas-mobilenet
+sudo docker build -t faas-mobilenet-rpi faas-mobilenet
+
+export DOCKER_ID_USER="salekd"
+docker login
+sudo docker tag faas-mobilenet-rpi $DOCKER_ID_USER/faas-mobilenet-rpi:1.0.0
+sudo docker push $DOCKER_ID_USER/faas-mobilenet-rpi:1.0.0
 ```
 
 This Dockerfile compiles protobuf and installs TensorFlow. I followed the example from
